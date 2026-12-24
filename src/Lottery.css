@@ -1,0 +1,305 @@
+
+.lottery-container {
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    padding: 50px 45px;
+    border-radius: 25px;
+    text-align: center;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+
+    animation: appear 0.6s ease;
+}
+
+/* Lucky Number Banner */
+
+.lucky-banner {
+    display: inline-block;
+    background: linear-gradient(135deg, #fff3cd, #ffe08a);
+    color: #805500;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.15);
+}
+
+.lucky-banner span {
+    color: #e67e22;
+    font-size: 27px;
+    margin-left: 5px;
+}
+
+/* Heading */
+
+.lottery-container h1 {
+    color: #252b48;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+/* Ticket */
+
+.ticket {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 35px 0;
+}
+
+.ticket-digit {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+
+    width: 100px;
+    height: 110px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 48px;
+    font-weight: bold;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+
+    transition: transform 0.3s ease;
+}
+
+.ticket-digit:hover {
+    transform: translateY(-8px) scale(1.05);
+}
+
+/* Sum */
+
+.ticket-sum {
+    color: #252b48;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-bottom: 18px;
+}
+
+
+/* Winner Section */
+
+.winner-section {
+    margin: 20px 0;
+    padding: 20px 10px;
+    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    border: 2px solid #86efac;
+    border-radius: 18px;
+    animation: winnerPop 0.6s ease;
+}
+
+.win-message {
+    color: #059669;
+    font-size: 25px;
+    font-weight: bold;
+    animation: glow 1.5s infinite alternate;
+}
+
+.winner-subtitle {
+    color: #047857;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.confetti {
+    font-size: 30px;
+    margin-bottom: 12px;
+    animation: celebrate 1s ease infinite;
+}
+
+.winner-stars {
+    font-size: 22px;
+    margin-top: 12px;
+    animation: sparkle 1.2s infinite alternate;
+}
+
+/* Winner popup animation */
+
+@keyframes winnerPop {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    70% {
+        transform: scale(1.08);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Glowing text */
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #86efac;
+    }
+
+    to {
+        text-shadow: 0 0 15px #22c55e;
+    }
+}
+
+/* Celebration */
+
+@keyframes celebrate {
+    0%, 100% {
+        transform: translateX(0) translateY(0) rotate(0deg);
+    }
+
+    25% {
+        transform: translateX(-12px) translateY(-8px) rotate(-10deg);
+    }
+
+    50% {
+        transform: translateX(0) translateY(-15px) rotate(0deg);
+    }
+
+    75% {
+        transform: translateX(12px) translateY(-8px) rotate(10deg);
+    }
+}
+
+/* Sparkle */
+
+@keyframes sparkle {
+    from {
+        transform: scale(0.9);
+        opacity: 0.6;
+    }
+
+    to {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+}
+
+
+.lose-message {
+    color: #e74c3c;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+/* Button */
+
+.lottery-container button {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+
+    border: none;
+    padding: 18px 35px;
+
+    font-size: 19px;
+    font-weight: bold;
+
+    border-radius: 12px;
+    cursor: pointer;
+
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+
+    transition: all 0.3s ease;
+}
+
+.lottery-container button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(102, 126, 234, 0.4);
+}
+
+.lottery-container button:active {
+    transform: scale(0.97);
+}
+
+
+.footer-text {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    text-align: center;
+}
+
+.footer-text span {
+    display: block;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.footer-text p {
+    color: #667eea;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.footer-text small {
+    color: #999;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+}
+
+
+/* Animation */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .lottery-container {
+        padding: 35px 18px;
+    }
+
+    .lottery-container h1 {
+        font-size: 30px;
+    }
+
+    .lucky-banner {
+        font-size: 16px;
+        padding: 12px 18px;
+    }
+
+    .ticket-digit {
+        width: 75px;
+        height: 85px;
+        font-size: 38px;
+    }
+
+    .ticket {
+        gap: 12px;
+    }
+
+    .ticket-sum {
+        font-size: 25px;
+    }
+
+    .win-message,
+    .lose-message {
+        font-size: 19px;
+    }
+}

@@ -1,0 +1,21 @@
+
+.app {
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #667eea 0%,
+        #764ba2 50%,
+        #a18cd1 100%
+    );
+
+    font-family: Arial, sans-serif;
+}
+
